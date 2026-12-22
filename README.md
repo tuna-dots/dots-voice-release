@@ -18,7 +18,7 @@
 
 [![노아와 주고받는 세 번의 대화 · 35초 낭독 예시](docs/guide/preview.png)](https://raw.githubusercontent.com/tuna-dots/dots-voice-release/main/docs/guide/quickstart.mp4)
 
-[채팅 낭독 예시 내려받기 · MP4](https://raw.githubusercontent.com/tuna-dots/dots-voice-release/main/docs/guide/quickstart.mp4) · [사용법 이미지 8장 내려받기 · ZIP](https://raw.githubusercontent.com/tuna-dots/dots-voice-release/main/docs/guide/images.zip)
+[채팅 낭독 예시 내려받기 · MP4](https://raw.githubusercontent.com/tuna-dots/dots-voice-release/main/docs/guide/quickstart.mp4) · [사용법 이미지 10장 내려받기 · ZIP](https://raw.githubusercontent.com/tuna-dots/dots-voice-release/main/docs/guide/images.zip)
 
 한국어로 받은 답변을 노아가 일본어로 읽는 35초 예시입니다. 채팅 화면과 대화는 시연용으로 구성했고, 닷츠 보이스로 합성한 음성을 사용했습니다. 실제 낭독이 시작되는 시간은 네트워크와 서비스 상태에 따라 달라집니다.
 
@@ -33,31 +33,55 @@
 
 키는 채팅이나 스크린샷에 공개하지 마세요. 모델에 따라 API 이용료가 발생할 수 있습니다. [Fish Audio 대시보드에서 사용량과 요금 확인하기](https://fish.audio/app/developers/)
 
+### 일본어 번역 연결하기
+
+한국어 목소리만 쓰면 이 단계는 건너뛰세요. 일본어로 들으려면 **계정 및 번역 → 일본어 번역 → 번역 서비스**에서 두 가지 중 하나만 선택합니다.
+
+**[03 · ChatGPT로 연결](docs/guide/03.png)**
+
+1. **ChatGPT**를 고르고 **Continue with ChatGPT**를 누릅니다.
+2. 브라우저에서 로그인한 뒤 앱에 **구독 사용 가능**이 표시되는지 확인합니다.
+3. **ChatGPT 번역 모델**을 선택하고 **저장 및 적용**을 누릅니다. 처음에는 **자동(속도 우선)**으로 두어도 됩니다. 모델 목록이 비어 있으면 **목록 새로고침**을 누르세요.
+
+**[04 · Gemini API로 연결](docs/guide/04.png)**
+
+1. [Google AI Studio의 API 키 페이지](https://aistudio.google.com/apikey)에서 본인 프로젝트의 키를 복사합니다. 키가 없으면 프로젝트를 선택해 생성하세요. [Google의 키 발급 안내](https://ai.google.dev/gemini-api/docs/api-key?hl=ko)도 참고할 수 있습니다.
+2. 닷츠 보이스에서 **Gemini API**를 고르고 **Gemini API 키**를 누릅니다. 복사한 키를 붙여 넣고 확인합니다. Fish Audio 키와 별도로 입력해야 합니다.
+3. **저장 및 적용**을 누르고 **키 저장됨**을 확인합니다. 이 표시는 키가 저장됐다는 뜻입니다.
+
+**[07 · 번역 시험하기](docs/guide/07.png)**
+
+일본어 목소리를 선택한 뒤 **시험 재생 → 문장 입력해서 재생**에서 짧은 한국어 문장을 입력하고 **번역하고 재생**을 누릅니다. 일본어 번역문과 음성이 나오는지 확인하세요. **샘플 재생**만으로는 번역 연결을 확인할 수 없습니다.
+
 <details>
-<summary>단계별 이미지 8장 펼치기</summary>
+<summary>단계별 이미지 10장 펼치기</summary>
 
 ![01 설치](docs/guide/01.png)
 
-![02 Fish Audio 키 발급과 번역 연결](docs/guide/02.png)
+![02 Fish Audio 키 발급](docs/guide/02.png)
 
-![03 오디오 장치](docs/guide/03.png)
+![03 ChatGPT 번역 연결](docs/guide/03.png)
 
-![04 목소리와 언어](docs/guide/04.png)
+![04 Gemini 번역 연결](docs/guide/04.png)
 
-![05 시험 재생](docs/guide/05.png)
+![05 오디오 장치](docs/guide/05.png)
 
-![06 자동 낭독](docs/guide/06.png)
+![06 목소리와 언어](docs/guide/06.png)
 
-![07 목소리 지정](docs/guide/07.png)
+![07 시험 재생](docs/guide/07.png)
 
-![08 중지와 업데이트](docs/guide/08.png)
+![08 자동 낭독](docs/guide/08.png)
+
+![09 목소리 지정](docs/guide/09.png)
+
+![10 중지와 업데이트](docs/guide/10.png)
 
 </details>
 
 ## 처음 실행하기
 
 1. Windows 11에서 ZIP을 모두 풀고 `DotsVoice/DotsVoice.exe`를 실행합니다.
-2. [Fish Audio 키를 발급받아 앱에 저장합니다.](#fish-audio-api-키-발급받기) 일본어 번역을 사용할 경우 ChatGPT 또는 Gemini API도 연결합니다.
+2. [Fish Audio 키를 발급받아 앱에 저장합니다.](#fish-audio-api-키-발급받기) 일본어로 들으려면 [ChatGPT 또는 Gemini API를 연결합니다.](#일본어-번역-연결하기)
 3. **목소리**와 **오디오 장치**를 고른 뒤 **저장 및 적용**을 누릅니다.
 4. **시험 재생 → 샘플 재생**으로 확인합니다. 직접 입력한 문장을 들어 보려면 **시험 재생 → 문장 입력해서 재생**을 선택합니다.
 
