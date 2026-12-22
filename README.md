@@ -4,11 +4,13 @@
 
 ## 다운로드
 
+<!-- dots-app -->
 [닷츠 보이스 v2026.12.22.1 다운로드](https://github.com/tuna-dots/dots-voice-release/releases/tag/dots-voice-v2026.12.22.1)에서 **DotsVoice-v2026.12.22.1.zip**을 받으세요.
+<!-- /dots-app -->
 
 - **기존 798MB 배포판**을 쓰는 경우 트레이에서 앱을 종료하고 새 ZIP의 `DotsVoice` 폴더를 기존 폴더에 합쳐 덮어쓰세요. `DotsVoice.exe` 옆에 `steam-voices`가 남아 있어야 합니다. 공식 샘플 310개가 모두 일치하면 다시 다운로드하지 않습니다. 키와 로그인, 개인 설정은 유지됩니다.
 - **이미 분리판을 설치했다면** 앱의 업데이트 화면에서 확인할 수 있습니다. 기존 `voice-pack`을 계속 사용합니다.
-- **처음 설치하거나 기존 팩이 불완전한 경우** 자동 업데이트가 켜져 있으면 전체 팩을 받습니다. 일본어 160개와 한국어 150개를 지원하며 Steam 설치는 필요하지 않습니다. 수동 설치는 [보이스팩 ZIP](https://github.com/tuna-dots/dots-voice-release/releases/download/dots-voice-v2026.12.22/DotsVoice-Voices-v2026.12.22.zip)의 `DotsVoice` 폴더를 본체와 합치세요. 음성 합성에는 인터넷 연결이 필요합니다.
+- **처음 설치하거나 기존 팩이 불완전한 경우** 자동 업데이트가 켜져 있으면 전체 팩을 받습니다. 일본어 160개와 한국어 150개를 지원하며 Steam 설치는 필요하지 않습니다. 수동 설치는 <!-- dots-voices -->[보이스팩 ZIP](https://github.com/tuna-dots/dots-voice-release/releases/download/dots-voice-v2026.12.22/DotsVoice-Voices-v2026.12.22.zip)<!-- /dots-voices -->의 `DotsVoice` 폴더를 본체와 합치세요. 음성 합성에는 인터넷 연결이 필요합니다.
 
 **업데이트**에서 본체와 보이스팩을 따로 관리할 수 있습니다. 시작할 때와 6시간마다 새 버전을 확인하며, 학생별로 올라온 변경은 해당 학생의 언어별 음성만 받습니다. 본체는 설정 창을 닫고 통화와 낭독이 끝나면 재시작합니다. 데스크탑 샬레 릴리스는 별도로 관리됩니다.
 
