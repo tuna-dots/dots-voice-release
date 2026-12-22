@@ -5,7 +5,7 @@
 ## 다운로드
 
 <!-- dots-app -->
-[닷츠 보이스 v2026.12.22.1 다운로드](https://github.com/tuna-dots/dots-voice-release/releases/tag/dots-voice-v2026.12.22.1)에서 **DotsVoice-v2026.12.22.1.zip**을 받으세요.
+**[닷츠 보이스 v2026.12.22.1 다운로드](https://github.com/tuna-dots/dots-voice-release/releases/download/dots-voice-v2026.12.22.1/DotsVoice-v2026.12.22.1.zip)** · [릴리스 안내](https://github.com/tuna-dots/dots-voice-release/releases/tag/dots-voice-v2026.12.22.1)
 <!-- /dots-app -->
 
 - **기존 798MB 배포판**을 쓰는 경우 트레이에서 앱을 종료하고 새 ZIP의 `DotsVoice` 폴더를 기존 폴더에 합쳐 덮어쓰세요. `DotsVoice.exe` 옆에 `steam-voices`가 남아 있어야 합니다. 공식 샘플 310개가 모두 일치하면 다시 다운로드하지 않습니다. 키와 로그인, 개인 설정은 유지됩니다.
