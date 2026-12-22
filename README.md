@@ -16,18 +16,29 @@
 
 ## 사용 가이드
 
-[![닷츠 보이스 설치부터 자동 낭독까지 · 48초 영상](docs/guide/preview.png)](https://raw.githubusercontent.com/tuna-dots/dots-voice-release/main/docs/guide/quickstart.mp4)
+[![노아와 주고받는 세 번의 대화 · 35초 낭독 예시](docs/guide/preview.png)](https://raw.githubusercontent.com/tuna-dots/dots-voice-release/main/docs/guide/quickstart.mp4)
 
-[예시 영상 내려받기 · MP4](https://raw.githubusercontent.com/tuna-dots/dots-voice-release/main/docs/guide/quickstart.mp4) · [사용법 이미지 8장 내려받기 · ZIP](https://raw.githubusercontent.com/tuna-dots/dots-voice-release/main/docs/guide/images.zip)
+[채팅 낭독 예시 내려받기 · MP4](https://raw.githubusercontent.com/tuna-dots/dots-voice-release/main/docs/guide/quickstart.mp4) · [사용법 이미지 8장 내려받기 · ZIP](https://raw.githubusercontent.com/tuna-dots/dots-voice-release/main/docs/guide/images.zip)
 
-설치부터 자동 낭독 설정까지 48초로 정리했습니다. 조작 화면은 설명용으로 재구성했습니다. 31초부터 실제 일본어 낭독을 들을 수 있습니다.
+한국어로 받은 답변을 노아가 일본어로 읽는 35초 예시입니다. 채팅 화면과 대화는 시연용으로 구성했고, 닷츠 보이스로 합성한 음성을 사용했습니다. 실제 낭독이 시작되는 시간은 네트워크와 서비스 상태에 따라 달라집니다.
+
+### Fish Audio API 키 발급받기
+
+한국어와 일본어 모두 음성 합성에 본인의 Fish Audio API 키가 필요합니다.
+
+1. 닷츠 보이스에서 **계정 및 번역 → Fish Audio → 키 발급**을 누릅니다. 브라우저가 열리지 않으면 [Fish Audio API 키 관리](https://fish.audio/ko/app/developers/api-keys/)로 직접 이동하세요.
+2. Fish Audio에 가입하거나 로그인하고 **API 키 생성**을 누릅니다. 화면 안내에 따라 키를 생성한 뒤 표시된 키를 복사합니다.
+3. 닷츠 보이스로 돌아와 **API 키** 칸에 붙여 넣고 **저장 및 적용**을 누릅니다.
+4. **시험 재생 → 샘플 재생**으로 확인합니다. 한국어만 사용한다면 번역 계정 연결은 건너뛰세요.
+
+키는 채팅이나 스크린샷에 공개하지 마세요. 모델에 따라 API 이용료가 발생할 수 있습니다. [Fish Audio 대시보드에서 사용량과 요금 확인하기](https://fish.audio/app/developers/)
 
 <details>
 <summary>단계별 이미지 8장 펼치기</summary>
 
 ![01 설치](docs/guide/01.png)
 
-![02 계정과 번역](docs/guide/02.png)
+![02 Fish Audio 키 발급과 번역 연결](docs/guide/02.png)
 
 ![03 오디오 장치](docs/guide/03.png)
 
@@ -46,7 +57,7 @@
 ## 처음 실행하기
 
 1. Windows 11에서 ZIP을 모두 풀고 `DotsVoice/DotsVoice.exe`를 실행합니다.
-2. **계정 및 번역**에 본인의 Fish Audio API 키를 입력합니다. 일본어 번역을 사용할 경우 ChatGPT 또는 Gemini API도 연결합니다.
+2. [Fish Audio 키를 발급받아 앱에 저장합니다.](#fish-audio-api-키-발급받기) 일본어 번역을 사용할 경우 ChatGPT 또는 Gemini API도 연결합니다.
 3. **목소리**와 **오디오 장치**를 고른 뒤 **저장 및 적용**을 누릅니다.
 4. **시험 재생 → 샘플 재생**으로 확인합니다. 직접 입력한 문장을 들어 보려면 **시험 재생 → 문장 입력해서 재생**을 선택합니다.
 
